@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://superkidsuniversetv.vercel.app/sitemap.xml
