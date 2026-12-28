@@ -9,9 +9,23 @@
       ]
     },
     {
-      "source": "/assets/(.*\\.pdf)",
+      "source": "/assets/brush_your_teeth_star_chart.pdf",
       "headers": [
         { "key": "Content-Disposition", "value": "inline; filename=\"Lumi_Bubu_Brush_Your_Teeth_Star_Chart.pdf\"" },
+        { "key": "Cache-Control", "value": "public, max-age=86400" }
+      ]
+    },
+    {
+      "source": "/assets/clean_up_star_chart.pdf",
+      "headers": [
+        { "key": "Content-Disposition", "value": "inline; filename=\"Lumi_Bubu_Clean_Up_Star_Chart.pdf\"" },
+        { "key": "Cache-Control", "value": "public, max-age=86400" }
+      ]
+    },
+    {
+      "source": "/assets/wash_hands_star_chart.pdf",
+      "headers": [
+        { "key": "Content-Disposition", "value": "inline; filename=\"Lumi_Bubu_Wash_Your_Hands_Star_Chart.pdf\"" },
         { "key": "Cache-Control", "value": "public, max-age=86400" }
       ]
     }

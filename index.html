@@ -34,7 +34,7 @@
         "name": "Wash Your Hands Song for Kids! | Super Kids TV",
         "description": "Original 3D animated English handwashing song featuring Lumi and Bubu with a built-in 20-second scrub timer for toddlers and preschoolers ages 2-5.",
         "thumbnailUrl": "https://superkidsuniversetv.vercel.app/assets/ep03_thumb.png",
-        "uploadDate": "2027-01-02T14:00:00Z",
+        "uploadDate": "2026-12-29T14:00:00Z",
         "duration": "PT2M43S",
         "inLanguage": "en",
         "isFamilyFriendly": true,
@@ -113,6 +113,20 @@
         "inLanguage": "en"
       },
       {
+        "@type": "Product",
+        "name": "Ultimate Toddler Daily Routine Mega Pack (8 Printable PDFs)",
+        "description": "8 high-resolution 300 DPI A4 printable PDF pages for toddlers ages 2-5: Brush Your Teeth, Clean Up & Wash Your Hands 7-day star reward charts, 6 cut-out daily routine flashcards, 6 toy box labels, 20-second handwashing sink poster, and Super Kid Helper award certificate.",
+        "image": "https://superkidsuniversetv.vercel.app/assets/mega_bundle_cover.png",
+        "brand": { "@type": "Brand", "name": "Super Kids Universe TV" },
+        "offers": {
+          "@type": "Offer",
+          "url": "https://psempirestudio.gumroad.com/l/super-kids-routine-mega-pack",
+          "priceCurrency": "USD",
+          "price": "4.99",
+          "availability": "https://schema.org/InStock"
+        }
+      },
+      {
         "@type": "FAQPage",
         "mainEntity": [
           {
@@ -170,6 +184,14 @@
               "@type": "Answer",
               "text": "Yes! Verse 2 counts all 20 seconds on screen while Lumi and Bubu wash palms, between fingers, thumbs, and wrists."
             }
+          },
+          {
+            "@type": "Question",
+            "name": "What is included in the $4.99 Ultimate Toddler Daily Routine Mega Pack?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It includes 8 print-ready 300 DPI A4 PDF pages: cover page, 3 seven-day star reward charts (Brush Teeth, Clean Up, Wash Hands), 6 cut-out daily routine flashcards, a Super Kid Helper award certificate, a 20-second bathroom sink handwashing poster, and 6 cut-out toy box labels."
+            }
           }
         ]
       }
@@ -218,6 +240,16 @@
     .btn:hover { transform: translateY(-2px); }
     .btn-pink { background: var(--pink); color: #fff; }
     .btn-mint { background: var(--mint); color: #fff; }
+    .btn-gold { background: var(--sun); color: var(--navy); }
+    .bundle-card {
+      background: linear-gradient(135deg, #fff8d6 0%, #eef9ff 55%, #e8fff5 100%);
+      border: 5px solid var(--sun);
+    }
+    .bundle-badge {
+      display: inline-block; background: var(--pink); color: #fff;
+      font-weight: 800; font-size: 0.85rem; letter-spacing: 0.04em;
+      padding: 5px 14px; border-radius: 999px; margin-bottom: 10px;
+    }
     main { max-width: 980px; margin: -24px auto 48px; padding: 0 18px; }
     .card {
       background: var(--card);
@@ -264,13 +296,31 @@
   </header>
 
   <main>
+    <section class="card bundle-card" id="mega-bundle">
+      <span class="bundle-badge">NEW &bull; 8-PAGE PRINTABLE PACK &bull; ONLY $4.99 USD</span>
+      <h2>Ultimate Toddler Daily Routine Mega Pack (Home, Daycare &amp; Preschool)</h2>
+      <div class="chart-grid" style="grid-template-columns: 320px 1fr;">
+        <img src="assets/mega_bundle_cover.png" alt="Ultimate Toddler Daily Routine 8-Page Printable PDF Mega Pack cover" style="border-color: var(--sun);" />
+        <div>
+          <p style="margin-bottom:12px;">Turn daily battles into giggles, stickers, and proud smiles! Everything parents and preschool teachers need for ages 2–5 — <strong>instant 300 DPI A4 digital download</strong>, print unlimited times!</p>
+          <ul style="margin:0 0 18px 20px; font-size:0.96rem;">
+            <li><strong>3 Star Reward Charts:</strong> Brush Teeth, Clean Up &amp; Wash Hands</li>
+            <li><strong>6 Cut-Out Routine Flashcards</strong> (Morning to Bedtime)</li>
+            <li><strong>20-Second Bathroom Sink Poster</strong> (4 Easy Steps!)</li>
+            <li><strong>6 Cut-Out Toy Box Labels</strong> + <strong>&ldquo;Super Kid Helper!&rdquo; Certificate</strong></li>
+          </ul>
+          <a class="btn btn-gold" href="https://psempirestudio.gumroad.com/l/super-kids-routine-mega-pack" target="_blank" rel="noopener">Get the 8-Page Mega Pack — $4.99</a>
+        </div>
+      </div>
+    </section>
+
     <section class="card" id="ep03">
       <h2>Episode 3 (NEW Pixar 3D!): Wash Your Hands Song! ("Bubble, Scrub, Super Hands!")</h2>
       <p style="margin-bottom:16px;">Make handwashing bubbly and fun! This <strong>2:43</strong> original 3D animated English song (116 BPM) teaches kids ages 2–5 warm water, soap suds, between fingers, thumbs, wrists, and includes a built-in <strong>20-second scrub timer</strong>!</p>
       <div class="video-wrap">
         <iframe src="https://www.youtube.com/embed/HD65sIUmsx8" title="Wash Your Hands Song for Kids! - Super Kids Universe TV" allowfullscreen loading="lazy"></iframe>
       </div>
-      <p style="margin-top:12px;font-size:0.95rem;color:#3d618f;"><em>Premieres Saturday, Jan 2, 2027 at 9:00 AM EST (7:30 PM IST) on YouTube @superkidsuniversetv!</em></p>
+      <p style="margin-top:12px;font-size:0.95rem;color:#3d618f;"><em>Premieres Tuesday, Dec 29, 2026 at 9:00 AM EST (7:30 PM IST) on YouTube @superkidsuniversetv!</em></p>
     </section>
 
     <section class="card" id="wash-hands-printable">
@@ -506,6 +556,10 @@ See you next time, Super Kids!</div>
         <h3>Is the 7-Day Toothbrushing Star Chart free to print?</h3>
         <p>Yes! Parents, caregivers, and preschool teachers can download and print the A4 PDF completely free for home or classroom use.</p>
       </div>
+      <div class="faq-item">
+        <h3>What is included in the $4.99 Ultimate Toddler Daily Routine Mega Pack?</h3>
+        <p>You get 8 print-ready 300 DPI A4 pages: a cover page, all 3 star reward charts (Brush Teeth, Clean Up &amp; Wash Hands), 6 cut-out daily routine flashcards, a &ldquo;Super Kid Helper!&rdquo; award certificate, a 20-second bathroom sink handwashing poster, and 6 cut-out toy box labels. <a href="https://psempirestudio.gumroad.com/l/super-kids-routine-mega-pack" target="_blank" rel="noopener" style="color:#14366e;font-weight:700;">Get it instantly on Gumroad &rarr;</a></p>
+      </div>
     </section>
   </main>
 
@@ -513,7 +567,8 @@ See you next time, Super Kids!</div>
     &copy; 2026 Super Kids Universe TV &bull; Original English Kids Songs &amp; Printables<br />
     <a href="https://www.youtube.com/@superkidsuniversetv" style="color:#14366e;">YouTube</a> &bull;
     <a href="https://www.instagram.com/superkidsuniversetv/" style="color:#14366e;">Instagram</a> &bull;
-    <a href="https://www.pinterest.com/superkidsuniversetv/" style="color:#14366e;">Pinterest</a>
+    <a href="https://www.pinterest.com/superkidsuniversetv/" style="color:#14366e;">Pinterest</a> &bull;
+    <a href="https://psempirestudio.gumroad.com/l/super-kids-routine-mega-pack" style="color:#14366e;">$4.99 Printable Pack</a>
   </footer>
 </body>
 </html>
