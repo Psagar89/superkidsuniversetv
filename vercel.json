@@ -28,6 +28,13 @@
         { "key": "Content-Disposition", "value": "inline; filename=\"Lumi_Bubu_Wash_Your_Hands_Star_Chart.pdf\"" },
         { "key": "Cache-Control", "value": "public, max-age=86400" }
       ]
+    },
+    {
+      "source": "/assets/stop_wait_go_safety_chart.pdf",
+      "headers": [
+        { "key": "Content-Disposition", "value": "inline; filename=\"Lumi_Bubu_Stop_Wait_Go_Safety_Chart.pdf\"" },
+        { "key": "Cache-Control", "value": "public, max-age=86400" }
+      ]
     }
   ]
 }
